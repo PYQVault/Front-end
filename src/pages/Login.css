@@ -1,0 +1,132 @@
+/* Wrapper */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+/* Card */
+.auth-card {
+  width: 355px;
+  min-height: 337px;
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 25px 22px;
+  text-align: center;
+}
+
+/* Title */
+.auth-title {
+  font-size: 31px;
+  color: #003285;
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.tab-switch {
+  position: relative;
+  display: flex;
+  border: 2px solid #ccc;
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.tab-switch button {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #003285;
+  z-index: 2;
+}
+
+.tab-switch button.active {
+  color: white;
+}
+
+/* Sliding background */
+.tab-slider {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(180deg, #1e4296, #8ba3db);
+  border-radius: 25px;
+  left: 0;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.tab-slider.right {
+  left: 50%;
+}
+
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-content input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 50px;
+  margin-bottom: 14px;
+  background-color: #ffffff;   /* WHITE */
+  color: #000000;
+
+  border: 1.5px solid #d9d9d9; /* 👈 BORDER COLOR */
+  border-radius: 12px;
+
+  font-size: 18px;
+  padding: 0 16px;
+  outline: none;
+}
+.form-content input::placeholder {
+  color: #b6b9bd;
+}
+.form-content input:focus {
+  border-color: #3e91ff;
+}
+
+/* Forgot password */
+.switch-link {
+  text-align: left;
+  font-size: 22px;
+  color: #3e91ff;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* Main button */
+.main-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 20px;
+  color: white;
+  background: linear-gradient(180deg, #1e4296, #8ba3db);
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.switch-text {
+  margin-top: 12px;
+  font-size: 22px;
+  color: #000000;   /* 👈 FORCE BLACK */
+  text-align: center;
+}
+
+.switch-link {
+  color: #3e91ff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
